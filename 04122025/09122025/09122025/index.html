@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      //operator
+      let num = 5;
+      let result = num % 2;
+      console.log("result of number:", result);
+      if (result == 0) {
+        console.log("Even");
+      } else {
+        console.log("odd");
+      }
+      let num1 = 2;
+      let num2 = 10;
+      let numof = num1 != num2;
+      console.log(numof);
+      if (num1 > num2) {
+        console.log("num1 gratter num2");
+      } else {
+        console.log("num1 smaller num2");
+      }
+      let student = [
+        {
+          name: "student1",
+          gender: "male",
+          age: 20,
+          exam: "pass",
+          score: "75",
+        },
+      ];
+      if (student[0].name.toLowerCase().startsWith("s")) {
+        //   if (student[0].age >= 18 && student[0].exam == "pass")
+        console.log(student[0].name);
+        console.log(`Student ${student[0].name} can join university`);
+      } else {
+        console.log("student can't join university");
+      }
+
+      if (student[0].score >= 90) {
+        console.log("student is grade A");
+      } else if (student[0].score >= 80) {
+        console.log("student is grade B");
+      } else if (student[0].score >= 70) {
+        console.log("student is grade C");
+      } else if (student[0].score >= 60) {
+        console.log("student is grade D");
+      } else if (student[0].score >= 50) {
+        console.log("student is grade E");
+      } else {
+        console.log("student is grade F");
+      }
+
+      let day = 8;
+      switch (day) {
+        case 1:
+          console.log("Monday");
+          break;
+        case 2:
+          console.log("Tuesday");
+          break;
+        case 3:
+          console.log("Wednesday");
+          break;
+        case 4:
+          console.log("Thursday");
+          break;
+        case 5:
+          console.log("Friday");
+          break;
+        case 6:
+          console.log("Saturday");
+          break;
+        case 7:
+          console.log("Sunday");
+          break;
+        default:
+          console.log("Invail day");
+          break;
+      }
+
+      //2,3
+    </script>
+  </body>
+</html>
